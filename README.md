@@ -374,6 +374,7 @@ In essence, Generative AI is about feeding an AI system vast amounts of data, tr
 
 ## Courses and Educational Materials
 
+* [Build an AI Agent in Python From Scratch | BlogLLM](https://blogllm.com/courses/build-ai-agents-python): free 15-lesson course that builds one AI agent in plain Python with the openai SDK and no framework, covering tool calling, structured outputs, memory, retrieval, planning, MCP, evals and tracing, with quizzes and a final exam
 * [Gemini by Example](https://geminibyexample.com): Learn the Gemini SDK through (annotated) code examples.
 * [Niraj-Lunavat/Artificial-Intelligence](https://github.com/Niraj-Lunavat/Artificial-Intelligence?tab=readme-ov-file#researchers): Awesome AI Learning with +100 AI Cheat-Sheets, Free online Books, Top Courses, Best Videos and Lectures, Papers, Tutorials, +99 Researchers, Premium Websites, +121 Datasets, Conferences, Frameworks, Tools
 * [Generative AI Explained by NVIDIA](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-07+V1): A no-coding course by NVIDIA that presents Generative AI concepts and applications, as well as the challenges and opportunities in the field 
